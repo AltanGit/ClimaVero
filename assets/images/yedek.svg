@@ -1,0 +1,14 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 400" role="img" aria-label="ClimaVero">
+  <defs>
+    <linearGradient id="sky" x1="0" y1="0" x2=".95" y2="1">
+      <stop stop-color="#edf9fe"/><stop offset="1" stop-color="#ddf6ec"/>
+    </linearGradient>
+  </defs>
+  <path fill="url(#sky)" d="M0 0h600v400H0z"/>
+  <circle fill="#fff" opacity=".9" cx="394" cy="120" r="54"/>
+  <path fill="#bbe9db" d="M0 266q98-78 226-6t224-8q75-50 150-28v176H0z"/>
+  <path fill="#94d9c6" d="M0 324q106-65 240-29t218 15 142-57v147H0z"/>
+  <path fill="#fff" stroke="#047857" stroke-linejoin="round" stroke-width="7" d="M223 294v-96l77-63 77 63v96z"/>
+  <path d="M205 211l95-80 95 80" fill="none" stroke="#047857" stroke-width="9" stroke-linecap="round" stroke-linejoin="round"/>
+  <path fill="#059669" d="M268 251c-5-32 27-45 70-48-2 49-20 66-60 58q14-26 46-47-37 15-56 37"/>
+</svg>

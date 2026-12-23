@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64"
+     width="64" height="64" role="img" aria-labelledby="title description">
+  <title id="title">ClimaVero</title>
+  <desc id="description">Mavi çatı çizgisi içe kıvrılarak iki yeşil hava akımı arasında bir yaprak oluşturur.</desc>
+  <path d="M56 22.5 37 8 Q33 5 29 8 L11 21.75 Q7 24.75 7 30
+           V42 Q7 53 17 56 Q26 40 43 37"
+        fill="none" stroke="#0284C7" stroke-width="8"
+        stroke-linecap="round" stroke-linejoin="round"/>
+  <path d="M17 43 C17 30 31 21 47 27 Q26 29 17 43Z
+           M24 61 Q30 50 43 45 Q55 41 61 30 V38 Q61 61 38 61Z"
+        fill="#059669"/>
+</svg>
